@@ -515,5 +515,16 @@
       "verb",
       "daily-life"
     ]
+  },
+  {
+    "id": "kr-0019",
+    "korean": "용도",
+    "english": "purpose; use; intended function",
+    "example_ko": "이 제품은 어떤 용도로 사용하나요?",
+    "example_en": "What is this product used for?",
+    "tags": [
+      "noun",
+      "daily-life"
+    ]
   }
 ]
