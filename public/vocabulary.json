@@ -526,5 +526,247 @@
       "noun",
       "daily-life"
     ]
+  },
+  {
+    "id": "kr-0020",
+    "korean": "임신 주수",
+    "english": "gestational age; weeks of pregnancy",
+    "example_ko": "현재 임신 주수가 어떻게 되세요?",
+    "example_en": "How many weeks pregnant are you?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0021",
+    "korean": "출산 예정일",
+    "english": "due date",
+    "example_ko": "출산 예정일이 언제예요?",
+    "example_en": "When is the baby due?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0022",
+    "korean": "입덧",
+    "english": "morning sickness",
+    "example_ko": "요즘 입덧이 심해졌어요.",
+    "example_en": "The morning sickness has gotten worse lately.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0023",
+    "korean": "태아",
+    "english": "fetus; unborn baby",
+    "example_ko": "태아가 건강하게 자라고 있어요.",
+    "example_en": "The baby is developing healthily.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0024",
+    "korean": "초음파 검사",
+    "english": "ultrasound scan",
+    "example_ko": "오늘 초음파 검사를 받으러 가요.",
+    "example_en": "We're going for an ultrasound today.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0025",
+    "korean": "태동",
+    "english": "fetal movement",
+    "example_ko": "태동이 느껴지기 시작했어요.",
+    "example_en": "I've started to feel the baby move.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0026",
+    "korean": "양수",
+    "english": "amniotic fluid",
+    "example_ko": "양수의 양은 정상인가요?",
+    "example_en": "Is the amount of amniotic fluid normal?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0027",
+    "korean": "진통",
+    "english": "labour pains",
+    "example_ko": "진통이 시작된 것 같아요.",
+    "example_en": "I think labour pains have started.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0028",
+    "korean": "자연분만",
+    "english": "vaginal delivery",
+    "example_ko": "자연분만이 가능할까요?",
+    "example_en": "Will a vaginal delivery be possible?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0029",
+    "korean": "제왕절개",
+    "english": "Caesarean section; C-section",
+    "example_ko": "제왕절개를 해야 하나요?",
+    "example_en": "Will a C-section be necessary?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0030",
+    "korean": "양수가 터지다",
+    "english": "one's water breaks",
+    "example_ko": "갑자기 양수가 터졌어요.",
+    "example_en": "My water suddenly broke.",
+    "tags": [
+      "verb",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0031",
+    "korean": "출산",
+    "english": "birth; childbirth",
+    "example_ko": "출산을 앞두고 있어요.",
+    "example_en": "The birth is approaching.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0032",
+    "korean": "산부인과",
+    "english": "obstetrics and gynaecology; OB-GYN",
+    "example_ko": "내일 산부인과에 가요.",
+    "example_en": "We're going to the OB-GYN tomorrow.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0033",
+    "korean": "임산부",
+    "english": "pregnant woman; expectant or new mother",
+    "example_ko": "임산부는 여기에 앉으셔도 돼요.",
+    "example_en": "Pregnant women can sit here.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0034",
+    "korean": "산전 검사",
+    "english": "prenatal testing",
+    "example_ko": "오늘 산전 검사를 받았어요.",
+    "example_en": "We had prenatal tests today.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0035",
+    "korean": "태반",
+    "english": "placenta",
+    "example_ko": "태반의 위치는 정상인가요?",
+    "example_en": "Is the position of the placenta normal?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0036",
+    "korean": "탯줄",
+    "english": "umbilical cord",
+    "example_ko": "제가 탯줄을 잘라도 될까요?",
+    "example_en": "Can I cut the umbilical cord?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0037",
+    "korean": "자궁",
+    "english": "uterus; womb",
+    "example_ko": "자궁이 수축하고 있어요.",
+    "example_en": "The uterus is contracting.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0038",
+    "korean": "자궁경부",
+    "english": "cervix",
+    "example_ko": "자궁경부가 얼마나 열렸나요?",
+    "example_en": "How dilated is the cervix?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0039",
+    "korean": "유도분만",
+    "english": "induced labour",
+    "example_ko": "유도분만이 필요할 수도 있어요.",
+    "example_en": "Induction may be necessary.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0040",
+    "korean": "무통주사",
+    "english": "epidural injection (during childbirth)",
+    "example_ko": "무통주사는 언제 맞을 수 있나요?",
+    "example_en": "When can she get an epidural?",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
+  },
+  {
+    "id": "kr-0041",
+    "korean": "산후조리",
+    "english": "postpartum recovery and care",
+    "example_ko": "출산 후에는 산후조리가 중요해요.",
+    "example_en": "Postpartum care is important after childbirth.",
+    "tags": [
+      "noun",
+      "pregnancy-childbirth"
+    ]
   }
 ]
